@@ -1,0 +1,7 @@
+{
+  "name": "AI Hairstyle Salon",
+  "description": "An elegant hair salon showcase featuring galleries for men, women, and braids. Includes a virtual try-on system powered by Gemini to see how new hairstyles look on you.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
